@@ -4,7 +4,7 @@
 * **Ask for an Access on Discord to Dev Team, then you will be able to do pull request.**
 * **Only with pull request. Then we will check the code to add it !**
 
-* We support Classic Kamael protocol 272 (dawn of heroes), 286 (tales untold), 306 (wild horizons).
+* We support Classic Kamael protocol 272 (dawn of heroes -> Development branch), 286 (tales untold -> tales untold branch), 306 (wild horizons -> wildhorizons branch) and Essence 306 (essence-306 branch).
 
 ## Report Bugs / Issues
 
