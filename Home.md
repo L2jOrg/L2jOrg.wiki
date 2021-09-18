@@ -20,7 +20,7 @@ To report bugs please use Issues tab on GitHub: https://github.com/L2jOrg/Datapa
 
 ## Requirements
 
-* Java 16
+* Java 17
 * MySql 8
 * Client protocol 272 / 286 / 306
 
